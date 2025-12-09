@@ -1,0 +1,26 @@
+2025-12-09 09:13:47.039 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-09 09:13:47.039 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-09 09:13:47.039 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-09 09:13:47.039 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-09 09:13:50.071 [info] Logged in as tga79-ctrl
+2025-12-09 09:13:50.093 [info] Can't use the Electron fetcher in this environment.
+2025-12-09 09:13:50.093 [info] Using the Node fetch fetcher.
+2025-12-09 09:13:51.873 [info] Got Copilot token for tga79-ctrl
+2025-12-09 09:13:51.873 [info] Copilot Chat: 0.33.5, VS Code: 1.106.3
+2025-12-09 09:13:51.902 [info] activationBlocker from 'languageModelAccess' took for 4772ms
+2025-12-09 09:13:52.997 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2025-12-09 09:13:53.073 [info] Registering default platform agent...
+2025-12-09 09:13:53.077 [info] activationBlocker from 'conversationFeature' took for 5974ms
+2025-12-09 09:13:53.080 [info] Successfully activated the GitHub.vscode-pull-request-github extension.
+2025-12-09 09:13:53.081 [info] [githubTitleAndDescriptionProvider] Initializing GitHub PR title and description provider provider.
+2025-12-09 09:13:53.081 [info] Successfully registered GitHub PR title and description provider.
+2025-12-09 09:13:53.167 [info] Fetched model metadata in 5977ms d968b4ea-7d8e-416c-8225-acb939604e00
+2025-12-09 09:13:53.498 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-09 09:13:53.502 [info] ccreq:7bf3407c.copilotmd | markdown
+2025-12-09 09:13:53.677 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-09 09:13:53.730 [info] Logged in as tga79-ctrl
+2025-12-09 09:13:54.758 [info] Got Copilot token for tga79-ctrl
+2025-12-09 09:13:54.773 [info] Copilot Chat: 0.33.5, VS Code: 1.106.3
+2025-12-09 09:13:55.961 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2025-12-09 09:13:59.351 [info] Fetched model metadata in 468ms 917a7e7f-e92b-4aee-a5ad-b54063bdb3c2
+2025-12-09 09:13:59.376 [info] ccreq:621fda60.copilotmd | markdown

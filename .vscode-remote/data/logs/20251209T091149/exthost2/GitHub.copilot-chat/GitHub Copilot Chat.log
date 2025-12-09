@@ -1,0 +1,28 @@
+2025-12-09 09:13:30.133 [info] [GitExtensionServiceImpl] Initializing Git extension service.
+2025-12-09 09:13:38.065 [info] [GitExtensionServiceImpl] Successfully activated the vscode.git extension.
+2025-12-09 09:13:38.067 [info] [GitExtensionServiceImpl] Enablement state of the vscode.git extension: true.
+2025-12-09 09:13:38.067 [info] [GitExtensionServiceImpl] Successfully registered Git commit message provider.
+2025-12-09 09:13:41.588 [info] Logged in as tga79-ctrl
+2025-12-09 09:13:41.611 [info] Can't use the Electron fetcher in this environment.
+2025-12-09 09:13:41.612 [info] Using the Node fetch fetcher.
+2025-12-09 09:13:43.635 [info] Got Copilot token for tga79-ctrl
+2025-12-09 09:13:43.636 [info] Copilot Chat: 0.33.5, VS Code: 1.106.3
+2025-12-09 09:13:43.676 [info] activationBlocker from 'languageModelAccess' took for 13378ms
+2025-12-09 09:13:46.640 [info] Fetched model metadata in 5126ms 3c3c3425-7f3d-4988-87d6-57117a26cc32
+2025-12-09 09:13:46.646 [info] Latest entry: ccreq:latest.copilotmd
+2025-12-09 09:13:46.647 [info] ccreq:e3c38e0d.copilotmd | markdown
+2025-12-09 09:13:47.182 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2025-12-09 09:13:47.274 [info] Registering default platform agent...
+2025-12-09 09:13:47.277 [info] activationBlocker from 'conversationFeature' took for 16989ms
+2025-12-09 09:13:47.284 [info] Successfully activated the GitHub.vscode-pull-request-github extension.
+2025-12-09 09:13:47.284 [info] [githubTitleAndDescriptionProvider] Initializing GitHub PR title and description provider provider.
+2025-12-09 09:13:47.284 [info] Successfully registered GitHub PR title and description provider.
+2025-12-09 09:13:48.091 [info] BYOK: Copilot Chat known models list fetched successfully.
+2025-12-09 09:13:50.079 [info] Logged in as tga79-ctrl
+2025-12-09 09:13:55.591 [info] Fetched model metadata in 7408ms e45d1eb9-8bd3-4eb8-8853-99ef8f95dd67
+2025-12-09 09:13:55.597 [info] ccreq:6441651d.copilotmd | markdown
+2025-12-09 09:13:55.681 [info] Got Copilot token for tga79-ctrl
+2025-12-09 09:13:55.681 [info] Copilot Chat: 0.33.5, VS Code: 1.106.3
+2025-12-09 09:13:56.782 [info] copilot token chat_enabled: true, sku: free_limited_copilot
+2025-12-09 09:14:00.082 [info] Fetched model metadata in 349ms abdfbdf7-2e45-4db7-a50f-c5bc4aa57ebd
+2025-12-09 09:14:00.086 [info] ccreq:e8629265.copilotmd | markdown

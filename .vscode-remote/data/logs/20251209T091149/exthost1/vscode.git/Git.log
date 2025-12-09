@@ -1,0 +1,179 @@
+2025-12-09 09:12:49.551 [info] [main] ログ レベル: Info
+2025-12-09 09:12:49.551 [info] [main] Git の検証が検出されました: "git"
+2025-12-09 09:12:49.551 [info] [main] "git" から Git "2.51.1" を使用しています
+2025-12-09 09:12:49.551 [info] [Model][doInitialScan] Initial repository scan started
+2025-12-09 09:12:49.551 [info] > git rev-parse --show-toplevel [64ms]
+2025-12-09 09:12:49.551 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:49.551 [info] > git rev-parse --show-toplevel [351ms]
+2025-12-09 09:12:49.551 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:49.551 [info] > git rev-parse --show-toplevel [103ms]
+2025-12-09 09:12:49.551 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:49.583 [info] > git rev-parse --show-toplevel [24ms]
+2025-12-09 09:12:49.583 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:49.611 [info] > git rev-parse --show-toplevel [18ms]
+2025-12-09 09:12:49.646 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [21ms]
+2025-12-09 09:12:49.735 [info] [Model][openRepository] Opened repository (path): /home/vscode/.nodenv
+2025-12-09 09:12:49.735 [info] [Model][openRepository] Opened repository (real path): /home/vscode/.nodenv
+2025-12-09 09:12:49.735 [info] [Model][openRepository] Opened repository (kind): repository
+2025-12-09 09:12:49.845 [info] > git config --get commit.template [49ms]
+2025-12-09 09:12:50.726 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [853ms]
+2025-12-09 09:12:50.727 [info] > git rev-parse --show-toplevel [906ms]
+2025-12-09 09:12:50.772 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/vscode/.nodenv/.git/refs/remotes/origin/main'
+2025-12-09 09:12:50.804 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [25ms]
+2025-12-09 09:12:50.819 [info] [Model][openRepository] Opened repository (path): /home/vscode/.oh-my-zsh
+2025-12-09 09:12:50.819 [info] [Model][openRepository] Opened repository (real path): /home/vscode/.oh-my-zsh
+2025-12-09 09:12:50.820 [info] [Model][openRepository] Opened repository (kind): repository
+2025-12-09 09:12:50.823 [info] > git rev-parse refs/remotes/origin/main [50ms]
+2025-12-09 09:12:51.564 [info] > git status -z -uall [698ms]
+2025-12-09 09:12:51.564 [info] > git check-ignore -v -z --stdin [17ms]
+2025-12-09 09:12:51.565 [info] > git rev-parse --show-toplevel [642ms]
+2025-12-09 09:12:51.566 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:51.567 [info] > git config --get commit.template [651ms]
+2025-12-09 09:12:51.568 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [662ms]
+2025-12-09 09:12:51.669 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [29ms]
+2025-12-09 09:12:51.691 [info] > git config --get commit.template [24ms]
+2025-12-09 09:12:51.691 [info] > git rev-parse --show-toplevel [37ms]
+2025-12-09 09:12:51.691 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:51.701 [info] > git config --get --local branch.main.vscode-merge-base [26ms]
+2025-12-09 09:12:51.701 [warning] [Git][config] git config failed: Failed to execute git
+2025-12-09 09:12:51.723 [info] > git rev-parse --show-toplevel [22ms]
+2025-12-09 09:12:51.729 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [14ms]
+2025-12-09 09:12:51.737 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/vscode/.nodenv/.git/refs/remotes/origin/main'
+2025-12-09 09:12:51.751 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [22ms]
+2025-12-09 09:12:51.756 [info] [Model][openRepository] Opened repository (path): /home/vscode/environment
+2025-12-09 09:12:51.756 [info] [Model][openRepository] Opened repository (real path): /home/vscode/environment
+2025-12-09 09:12:51.756 [info] [Model][openRepository] Opened repository (kind): repository
+2025-12-09 09:12:51.768 [info] > git rev-parse refs/remotes/origin/main [31ms]
+2025-12-09 09:12:51.921 [info] > git status -z -uall [149ms]
+2025-12-09 09:12:51.923 [info] > git rev-parse --show-toplevel [156ms]
+2025-12-09 09:12:51.923 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:51.951 [info] [Model][doInitialScan] Initial repository scan completed - repositories (3), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-12-09 09:12:51.965 [info] > git config --get commit.template [203ms]
+2025-12-09 09:12:52.129 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [319ms]
+2025-12-09 09:12:52.139 [info] [Git][getRemotes] No remotes found in the git config file
+2025-12-09 09:12:52.153 [info] > git rev-parse --show-toplevel [38ms]
+2025-12-09 09:12:52.153 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:52.162 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [23ms]
+2025-12-09 09:12:52.237 [info] > git status -z -uall [53ms]
+2025-12-09 09:12:52.268 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [67ms]
+2025-12-09 09:12:52.440 [info] > git rev-parse --show-toplevel [202ms]
+2025-12-09 09:12:52.440 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:52.575 [info] > git config --get commit.template [221ms]
+2025-12-09 09:12:52.575 [info] > git reflog main --grep-reflog=branch: Created from *. [866ms]
+2025-12-09 09:12:52.619 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [320ms]
+2025-12-09 09:12:52.913 [info] > git check-ignore -v -z --stdin [106ms]
+2025-12-09 09:12:52.913 [info] > git check-ignore -v -z --stdin [74ms]
+2025-12-09 09:12:52.915 [info] > git config --get --local branch.main.vscode-merge-base [236ms]
+2025-12-09 09:12:52.915 [warning] [Git][config] git config failed: Failed to execute git
+2025-12-09 09:12:52.925 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [306ms]
+2025-12-09 09:12:52.992 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [39ms]
+2025-12-09 09:12:53.002 [info] > git reflog main --grep-reflog=branch: Created from *. [77ms]
+2025-12-09 09:12:53.643 [info] [Git][getRemotes] No remotes found in the git config file
+2025-12-09 09:12:53.727 [info] > git check-ignore -v -z --stdin [982ms]
+2025-12-09 09:12:53.727 [info] > git config --add --local branch.main.vscode-merge-base origin/main [726ms]
+2025-12-09 09:12:53.728 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2044ms]
+2025-12-09 09:12:53.735 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [95ms]
+2025-12-09 09:12:53.991 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/vscode/.oh-my-zsh/.git/refs/remotes/origin/master'
+2025-12-09 09:12:54.094 [info] > git status -z -uall [337ms]
+2025-12-09 09:12:54.351 [info] > git rev-parse refs/remotes/origin/master [360ms]
+2025-12-09 09:12:54.457 [info] > git config --get commit.template [503ms]
+2025-12-09 09:12:54.457 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [678ms]
+2025-12-09 09:12:54.616 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [160ms]
+2025-12-09 09:12:54.628 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [28ms]
+2025-12-09 09:12:54.645 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/vscode/.nodenv/.git/refs/remotes/origin/main'
+2025-12-09 09:12:54.647 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-12-09 09:12:54.701 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [6ms]
+2025-12-09 09:12:55.802 [info] > git status -z -uall [1119ms]
+2025-12-09 09:12:55.802 [info] > git config --local -l [485ms]
+2025-12-09 09:12:56.056 [info] > git merge-base refs/heads/main refs/remotes/origin/main [138ms]
+2025-12-09 09:12:56.072 [info] > git config --get --local branch.main.remote [253ms]
+2025-12-09 09:12:56.072 [warning] [Git][config] git config failed: Failed to execute git
+2025-12-09 09:12:56.222 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% d2cd29ed174b21f0387d7dbaf9377c9b5ae372e5...refs/remotes/origin/main -- [157ms]
+2025-12-09 09:12:56.223 [info] > git merge-base refs/heads/main refs/remotes/origin/main [277ms]
+2025-12-09 09:12:56.454 [info] > git rev-parse --show-toplevel [299ms]
+2025-12-09 09:12:56.454 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:56.454 [info] > git config --get --local branch.main.merge [357ms]
+2025-12-09 09:12:56.455 [warning] [Git][config] git config failed: Failed to execute git
+2025-12-09 09:12:56.482 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% d2cd29ed174b21f0387d7dbaf9377c9b5ae372e5...refs/remotes/origin/main -- [220ms]
+2025-12-09 09:12:56.485 [info] > git rev-parse --show-toplevel [20ms]
+2025-12-09 09:12:56.485 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:56.629 [info] > git rev-parse --show-toplevel [49ms]
+2025-12-09 09:12:56.629 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:57.145 [info] > git rev-parse --show-toplevel [73ms]
+2025-12-09 09:12:57.145 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:12:57.889 [info] > git status -z -uall [3505ms]
+2025-12-09 09:12:57.919 [info] > git config --local -l [582ms]
+2025-12-09 09:12:58.503 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [450ms]
+2025-12-09 09:12:58.629 [info] > git config --get --local branch.master.vscode-merge-base [101ms]
+2025-12-09 09:12:58.629 [warning] [Git][config] git config failed: Failed to execute git
+2025-12-09 09:12:58.663 [info] > git config --get commit.template [519ms]
+2025-12-09 09:12:58.861 [info] > git reflog master --grep-reflog=branch: Created from *. [198ms]
+2025-12-09 09:12:58.992 [info] > git config --local -l [213ms]
+2025-12-09 09:12:59.069 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [181ms]
+2025-12-09 09:12:59.071 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [202ms]
+2025-12-09 09:12:59.117 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/vscode/.oh-my-zsh/.git/refs/remotes/origin/master'
+2025-12-09 09:12:59.120 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [38ms]
+2025-12-09 09:12:59.185 [info] > git rev-parse refs/remotes/origin/master [66ms]
+2025-12-09 09:12:59.294 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [58ms]
+2025-12-09 09:12:59.653 [info] > git status -z -uall [447ms]
+2025-12-09 09:13:02.326 [info] > git config --add --local branch.master.vscode-merge-base origin/master [3185ms]
+2025-12-09 09:13:02.607 [info] > git config --get commit.template [121ms]
+2025-12-09 09:13:02.720 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [53ms]
+2025-12-09 09:13:02.749 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/vscode/.oh-my-zsh/.git/refs/remotes/origin/master'
+2025-12-09 09:13:02.770 [info] > git rev-parse refs/remotes/origin/master [21ms]
+2025-12-09 09:13:02.884 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [34ms]
+2025-12-09 09:13:03.109 [info] > git status -z -uall [292ms]
+2025-12-09 09:13:03.156 [info] > git merge-base refs/heads/master refs/remotes/origin/master [31ms]
+2025-12-09 09:13:03.201 [info] > git merge-base refs/heads/master refs/remotes/origin/master [68ms]
+2025-12-09 09:13:03.278 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% d1c04d8a33f9127d03b69617c5367db5ceebc8a7...refs/remotes/origin/master -- [81ms]
+2025-12-09 09:13:03.291 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% d1c04d8a33f9127d03b69617c5367db5ceebc8a7...refs/remotes/origin/master -- [19ms]
+2025-12-09 09:13:06.275 [info] > git rev-parse --show-toplevel [10ms]
+2025-12-09 09:13:06.275 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:11.279 [info] > git rev-parse --show-toplevel [5ms]
+2025-12-09 09:13:11.279 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:14.094 [info] > git rev-parse --show-toplevel [4ms]
+2025-12-09 09:13:14.094 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:14.114 [info] > git rev-parse --show-toplevel [5ms]
+2025-12-09 09:13:14.114 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:14.142 [info] > git rev-parse --show-toplevel [7ms]
+2025-12-09 09:13:14.142 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:16.015 [info] > git rev-parse --show-toplevel [3ms]
+2025-12-09 09:13:16.015 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:25.284 [info] > git rev-parse --show-toplevel [4ms]
+2025-12-09 09:13:25.284 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:29.067 [info] > git rev-parse --show-toplevel [2ms]
+2025-12-09 09:13:29.067 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:31.503 [info] > git rev-parse --show-toplevel [27ms]
+2025-12-09 09:13:31.503 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:47.394 [info] > git rev-parse --show-toplevel [34ms]
+2025-12-09 09:13:47.394 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:48.745 [info] > git rev-parse --show-toplevel [83ms]
+2025-12-09 09:13:48.745 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:17:12.731 [info] > git rev-parse --show-toplevel [2ms]
+2025-12-09 09:17:12.747 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [5ms]
+2025-12-09 09:17:12.759 [info] [Model][openRepository] Opened repository (path): /home/vscode
+2025-12-09 09:17:12.759 [info] [Model][openRepository] Opened repository (real path): /home/vscode
+2025-12-09 09:17:12.759 [info] [Model][openRepository] Opened repository (kind): repository
+2025-12-09 09:17:12.792 [info] [Git][getRemotes] No remotes found in the git config file
+2025-12-09 09:17:12.792 [info] > git config --get commit.template [13ms]
+2025-12-09 09:17:12.793 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2025-12-09 09:17:12.794 [warning] [Git][getBranch] No such branch: main
+2025-12-09 09:17:12.819 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [0ms]
+2025-12-09 09:17:13.652 [info] > git check-ignore -v -z --stdin [124ms]
+2025-12-09 09:17:13.656 [info] > git check-ignore -v -z --stdin [106ms]
+2025-12-09 09:17:13.658 [info] > git check-ignore -v -z --stdin [80ms]
+2025-12-09 09:17:13.659 [info] > git check-ignore -v -z --stdin [35ms]
+2025-12-09 09:17:13.781 [info] > git status -z -uall [977ms] (cancelled)
+2025-12-09 09:17:15.512 [info] > git config --local -l [1338ms]
+2025-12-09 09:17:15.521 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1364ms]
+2025-12-09 09:17:15.521 [warning] [Git][getBranch] No such branch: main
+2025-12-09 09:17:15.522 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2025-12-09 09:17:15.526 [info] > git config --get --local branch.main.remote [5ms]
+2025-12-09 09:17:15.526 [warning] [Git][config] git config failed: Failed to execute git
+2025-12-09 09:17:15.552 [info] > git config --get commit.template [48ms]
+2025-12-09 09:17:15.555 [info] [Git][getRemotes] No remotes found in the git config file
+2025-12-09 09:17:15.592 [info] > git config --get --local branch.main.merge [41ms]
+2025-12-09 09:17:15.593 [warning] [Git][config] git config failed: Failed to execute git
+2025-12-09 09:17:15.596 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [16ms]
+2025-12-09 09:17:15.596 [warning] [Git][getBranch] No such branch: main
+2025-12-09 09:17:15.665 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]

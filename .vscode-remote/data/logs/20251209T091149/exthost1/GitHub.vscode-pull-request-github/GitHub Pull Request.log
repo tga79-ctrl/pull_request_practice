@@ -1,0 +1,75 @@
+2025-12-09 09:12:51.730 [warning] /home/vscode/.ssh/config: ENOENT: no such file or directory, open '/home/vscode/.ssh/config'
+2025-12-09 09:12:51.730 [info] [Activation] Extension version: 0.122.1
+2025-12-09 09:12:52.899 [info] [Authentication] Creating hub for .com
+2025-12-09 09:12:55.036 [info] [Activation] Registering built in git provider.
+2025-12-09 09:12:55.038 [info] [Activation] Looking for git repository
+2025-12-09 09:12:55.038 [info] [Activation] Found 0 repositories during activation
+2025-12-09 09:12:55.038 [info] [Activation] Git repository found, initializing review manager and pr tree view.
+2025-12-09 09:12:55.151 [info] [GitAPI] Registering git provider
+2025-12-09 09:12:55.151 [info] [Review+0] Validate state in progress
+2025-12-09 09:12:55.151 [info] [Review+0] Validating state...
+2025-12-09 09:12:55.151 [info] [Review+1] Validate state in progress
+2025-12-09 09:12:55.151 [info] [Review+1] Validating state...
+2025-12-09 09:12:55.151 [info] [Review+2] Validate state in progress
+2025-12-09 09:12:55.151 [info] [Review+2] Validating state...
+2025-12-09 09:12:55.188 [warning] No remotes found. The following remotes are missing: origin, upstream
+2025-12-09 09:12:55.222 [info] [FolderRepositoryManager+0] No GitHub remotes found for folder /home/vscode/environment
+2025-12-09 09:12:55.224 [info] [FolderRepositoryManager+0] Trying to use globalState for assignableUsers.
+2025-12-09 09:12:55.770 [info] [FolderRepositoryManager+1] Found GitHub remote for folder /home/vscode/.oh-my-zsh
+2025-12-09 09:12:55.770 [info] [FolderRepositoryManager+2] Found GitHub remote for folder /home/vscode/.nodenv
+2025-12-09 09:12:55.820 [info] [Review+0] No matching pull request metadata found locally for current branch main
+2025-12-09 09:12:55.890 [info] [Activation] Repo state for file:///home/vscode/.nodenv changed.
+2025-12-09 09:12:55.890 [info] [Activation] Repo file:///home/vscode/.nodenv has already been setup.
+2025-12-09 09:12:56.098 [info] [FolderRepositoryManager+0] GlobalState does not exist for assignableUsers.
+2025-12-09 09:12:56.114 [info] [FolderRepositoryManager+2] Trying to use globalState for assignableUsers.
+2025-12-09 09:12:56.413 [info] [GitPostCommitCommands] Trying to register post commit commands.
+2025-12-09 09:12:56.413 [info] [GitPostCommitCommands] GitHub remote(s) found, registering post commit commands.
+2025-12-09 09:12:56.413 [info] [GitPostCommitCommands] Looking for remote. Comparing 1 local repo remotes with 2 GitHub repositories.
+2025-12-09 09:12:56.413 [info] [GitPostCommitCommands] Found a repo when getting post commit commands.
+2025-12-09 09:12:56.413 [info] [GitPostCommitCommands] Looking for remote. Comparing 1 local repo remotes with 2 GitHub repositories.
+2025-12-09 09:12:56.413 [info] [GitPostCommitCommands] Found a repo when getting post commit commands.
+2025-12-09 09:12:56.456 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2025-12-09 09:12:56.491 [info] [FolderRepositoryManager+2] GlobalState does not exist for assignableUsers.
+2025-12-09 09:12:57.251 [info] [FolderRepositoryManager+2] Trying to use globalState for assignableUsers.
+2025-12-09 09:12:57.942 [info] [Review+2] No matching pull request metadata found locally for current branch main
+2025-12-09 09:12:58.023 [info] [GitPostCommitCommands] Looking for remote. Comparing 1 local repo remotes with 2 GitHub repositories.
+2025-12-09 09:12:58.023 [info] [GitPostCommitCommands] Found a repo when getting post commit commands.
+2025-12-09 09:12:58.023 [info] [GitPostCommitCommands] Looking for remote. Comparing 1 local repo remotes with 2 GitHub repositories.
+2025-12-09 09:12:58.023 [info] [GitPostCommitCommands] Found a repo when getting post commit commands.
+2025-12-09 09:12:58.023 [info] [Activation] Repo state for file:///home/vscode/.oh-my-zsh changed.
+2025-12-09 09:12:58.023 [info] [Activation] Repo file:///home/vscode/.oh-my-zsh has already been setup.
+2025-12-09 09:12:58.752 [info] [FolderRepositoryManager+1] Trying to use globalState for assignableUsers.
+2025-12-09 09:12:58.782 [info] [FolderRepositoryManager+2] GlobalState does not exist for assignableUsers.
+2025-12-09 09:12:58.995 [info] [Review+1] No matching pull request metadata found locally for current branch master
+2025-12-09 09:12:59.698 [info] [Review+2] No matching pull request metadata found on GitHub for current branch main
+2025-12-09 09:12:59.701 [info] [GitPostCommitCommands] Looking for remote. Comparing 1 local repo remotes with 2 GitHub repositories.
+2025-12-09 09:12:59.702 [info] [GitPostCommitCommands] Found a repo when getting post commit commands.
+2025-12-09 09:12:59.702 [info] [GitPostCommitCommands] Looking for remote. Comparing 1 local repo remotes with 2 GitHub repositories.
+2025-12-09 09:12:59.702 [info] [GitPostCommitCommands] Found a repo when getting post commit commands.
+2025-12-09 09:12:59.977 [info] [FolderRepositoryManager+1] GlobalState does not exist for assignableUsers.
+2025-12-09 09:13:00.666 [info] [FolderRepositoryManager+2] Using in-memory cached assignable users.
+2025-12-09 09:13:01.960 [info] [Review+1] No matching pull request metadata found on GitHub for current branch master
+2025-12-09 09:17:12.753 [info] [GitAPI] Repository file:///home/vscode has been opened
+2025-12-09 09:17:12.759 [info] [Review+3] Validate state in progress
+2025-12-09 09:17:12.759 [info] [Review+3] Validating state...
+2025-12-09 09:17:12.763 [warning] No remotes found. The following remotes are missing: origin, upstream
+2025-12-09 09:17:12.763 [info] [FolderRepositoryManager+3] No GitHub remotes found for folder /home/vscode
+2025-12-09 09:17:12.763 [info] [FolderRepositoryManager+3] Trying to use globalState for assignableUsers.
+2025-12-09 09:17:12.907 [info] [FolderRepositoryManager+3] Using globalState assignableUsers for 0.
+2025-12-09 09:17:14.141 [info] [GitPostCommitCommands] Looking for remote. Comparing 0 local repo remotes with 2 GitHub repositories.
+2025-12-09 09:17:14.141 [info] [GitPostCommitCommands] Found no repos when getting post commit commands.
+2025-12-09 09:17:14.141 [info] [GitPostCommitCommands] Looking for remote. Comparing 0 local repo remotes with 2 GitHub repositories.
+2025-12-09 09:17:14.141 [info] [GitPostCommitCommands] Found no repos when getting post commit commands.
+2025-12-09 09:17:14.141 [info] [Review+3] Validate state in progress
+2025-12-09 09:17:14.141 [info] [Review+3] Validating state...
+2025-12-09 09:17:14.141 [info] [Activation] Repo state for file:///home/vscode changed.
+2025-12-09 09:17:14.141 [info] [Activation] Repo file:///home/vscode has already been setup.
+2025-12-09 09:17:14.158 [warning] No remotes found. The following remotes are missing: origin, upstream
+2025-12-09 09:17:14.158 [info] [GitPostCommitCommands] Looking for remote. Comparing 0 local repo remotes with 2 GitHub repositories.
+2025-12-09 09:17:14.158 [info] [GitPostCommitCommands] Found no repos when getting post commit commands.
+2025-12-09 09:17:14.158 [info] [GitPostCommitCommands] Looking for remote. Comparing 0 local repo remotes with 2 GitHub repositories.
+2025-12-09 09:17:14.160 [info] [GitPostCommitCommands] Found no repos when getting post commit commands.
+2025-12-09 09:17:14.160 [info] [FolderRepositoryManager+3] No GitHub remotes found for folder /home/vscode
+2025-12-09 09:17:14.161 [info] [FolderRepositoryManager+3] Using in-memory cached assignable users.
+2025-12-09 09:17:15.521 [info] [Review+3] No matching pull request metadata found locally for current branch main
+2025-12-09 09:17:15.593 [info] [Review+3] No matching pull request metadata found on GitHub for current branch main

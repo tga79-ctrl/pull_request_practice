@@ -1,0 +1,15 @@
+2025-12-09 09:13:41.701 [info] [main] ログ レベル: Info
+2025-12-09 09:13:41.701 [info] [main] Git の検証が検出されました: "git"
+2025-12-09 09:13:41.701 [info] [main] "git" から Git "2.51.1" を使用しています
+2025-12-09 09:13:41.701 [info] [Model][doInitialScan] Initial repository scan started
+2025-12-09 09:13:41.701 [info] > git rev-parse --show-toplevel [285ms]
+2025-12-09 09:13:41.701 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:41.701 [info] > git rev-parse --show-toplevel [1236ms]
+2025-12-09 09:13:41.701 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:41.701 [info] > git rev-parse --show-toplevel [136ms]
+2025-12-09 09:13:41.701 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:42.019 [info] > git rev-parse --show-toplevel [228ms]
+2025-12-09 09:13:42.019 [info] fatal: not a git repository (or any of the parent directories): .git
+2025-12-09 09:13:42.022 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-12-09 09:13:46.653 [info] > git rev-parse --show-toplevel [72ms]
+2025-12-09 09:13:46.653 [info] fatal: not a git repository (or any of the parent directories): .git

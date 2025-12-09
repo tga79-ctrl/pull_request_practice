@@ -1,0 +1,189 @@
+2025-12-09 09:13:18.020 [info] Extension host with pid 2548 started
+2025-12-09 09:13:18.753 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2025-12-09 09:13:18.756 [info] ExtensionService#_doActivateExtension mechatroner.rainbow-csv, startup: false, activationEvent: 'onLanguage:plaintext'
+2025-12-09 09:13:18.756 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-12-09 09:13:18.757 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onChatParticipant:github.copilot.editsAgent'
+2025-12-09 09:13:18.761 [info] ExtensionService#_doActivateExtension GitHub.codespaces, startup: false, activationEvent: 'onCommand:github.codespaces.activate'
+2025-12-09 09:13:18.763 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: '*', root cause: vscode.git
+2025-12-09 09:13:18.766 [info] ExtensionService#_doActivateExtension christian-kohler.path-intellisense, startup: false, activationEvent: '*'
+2025-12-09 09:13:18.767 [info] ExtensionService#_doActivateExtension mhutchie.git-graph, startup: false, activationEvent: '*'
+2025-12-09 09:13:18.770 [info] ExtensionService#_doActivateExtension vscode.tunnel-forwarding, startup: false, activationEvent: 'onTunnel'
+2025-12-09 09:13:24.348 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:6611)
+    at Object.33559 (/home/vscode/.vscode-remote/extensions/node_modules/axios/dist/node/axios.cjs:1363:20)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at Object.86259 (/home/vscode/.vscode-remote/extensions/node_modules/@microsoft/dev-tunnels-management/tunnelManagementHttpClient.js:10:17)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at Object.74061 (/home/vscode/.vscode-remote/extensions/node_modules/@microsoft/dev-tunnels-management/index.js:19:14)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at Object.48577 (/home/vscode/.vscode-remote/extensions/node_modules/@microsoft/dev-tunnels-connections/tunnelConnectionSession.js:7:34)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at Object.19773 (/home/vscode/.vscode-remote/extensions/node_modules/@microsoft/dev-tunnels-connections/tunnelRelayTunnelClient.js:14:35)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at Object.73551 (/home/vscode/.vscode-remote/extensions/node_modules/@microsoft/dev-tunnels-connections/index.js:31:14)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at Object.72780 (/home/vscode/.vscode-remote/extensions/codespaces-internal/dist/src/connection/tunnelProvider.js:20:35)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at Object.44731 (/home/vscode/.vscode-remote/extensions/codespaces-internal/dist/src/connection/index.js:18:14)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at Object.8622 (/home/vscode/.vscode-remote/extensions/codespaces-internal/dist/src/index.js:17:14)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at Object.14086 (/home/vscode/.vscode-remote/extensions/vscode-command-framework/dist/src/vscodeIdleStatus/VscodeActivityProvider.js:4:31)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at Object.82235 (/home/vscode/.vscode-remote/extensions/vscode-command-framework/dist/src/index.js:53:32)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1556:244351
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23555
+    at Object.<anonymous> (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23594)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at Function.e._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:5984)
+    at Function.t._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:220:22582)
+    at Function.s._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:212:24094)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at kX.Cb (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:251:1253)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 09:13:24.530 [warning] Using default string since no string found in i18n bundle that has the key: Keep Defaults
+2025-12-09 09:13:24.530 [warning] Using default string since no string found in i18n bundle that has the key: Configure Options
+2025-12-09 09:13:24.530 [warning] Using default string since no string found in i18n bundle that has the key: Finish
+2025-12-09 09:13:24.539 [warning] Using default string since no string found in i18n bundle that has the key: Learn More
+2025-12-09 09:13:24.539 [warning] Using default string since no string found in i18n bundle that has the key: Documentation on predefined container definitions
+2025-12-09 09:13:24.597 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:6611)
+    at Object.5886 (/home/vscode/.vscode-remote/extensions/node_modules/axios/lib/platform/common/utils.js:3:20)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1556:263949
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23555
+    at Object.<anonymous> (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23594)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at Function.e._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:5984)
+    at Function.t._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:220:22582)
+    at Function.s._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:212:24094)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at kX.Cb (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:251:1253)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 09:13:24.607 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:6611)
+    at getUserAgent (/home/vscode/.vscode-remote/extensions/node_modules/universal-user-agent/dist-web/index.js:2:5)
+    at Object.5886 (/home/vscode/.vscode-remote/extensions/node_modules/@octokit/endpoint/dist-src/defaults.js:3:53)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1556:263949
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23555
+    at Object.<anonymous> (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23594)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at Function.e._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:5984)
+    at Function.t._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:220:22582)
+    at Function.s._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:212:24094)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at kX.Cb (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:251:1253)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 09:13:24.610 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:6611)
+    at getUserAgent (/home/vscode/.vscode-remote/extensions/node_modules/universal-user-agent/dist-web/index.js:2:5)
+    at Object.5886 (/home/vscode/.vscode-remote/extensions/node_modules/@octokit/request/dist-src/index.js:7:52)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1556:263949
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23555
+    at Object.<anonymous> (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23594)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at Function.e._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:5984)
+    at Function.t._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:220:22582)
+    at Function.s._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:212:24094)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at kX.Cb (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:251:1253)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 09:13:24.611 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:6611)
+    at getUserAgent (/home/vscode/.vscode-remote/extensions/node_modules/universal-user-agent/dist-web/index.js:2:5)
+    at Object.5886 (/home/vscode/.vscode-remote/extensions/node_modules/@octokit/graphql/dist-web/index.js:112:52)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1556:263949
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23555
+    at Object.<anonymous> (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23594)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at Function.e._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:5984)
+    at Function.t._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:220:22582)
+    at Function.s._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:212:24094)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at kX.Cb (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:251:1253)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 09:13:24.613 [error] PendingMigrationError: navigator is now a global in nodejs, please see https://aka.ms/vscode-extensions/navigator for additional info on this error.
+    at get (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:6611)
+    at getUserAgent (/home/vscode/.vscode-remote/extensions/node_modules/universal-user-agent/dist-web/index.js:2:5)
+    at Object.5886 (/home/vscode/.vscode-remote/extensions/node_modules/@octokit/core/dist-web/index.js:16:52)
+    at __webpack_require__ (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/webpack/bootstrap:19:32)
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1556:263949
+    at /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23555
+    at Object.<anonymous> (/home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4/out/bundle/extension-node.js:1563:23594)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1263:12)
+    at Function.e._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:402:5984)
+    at Function.t._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:220:22582)
+    at Function.s._load (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:212:24094)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12)
+    at require (node:internal/modules/helpers:147:16)
+    at kX.Cb (file:///vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/api/node/extensionHostProcess.js:251:1253)
+    at processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-12-09 09:13:24.900 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2025-12-09 09:13:26.774 [warning] Using default string since no string found in i18n bundle that has the key: Created from VS Code via the [GitHub Pull Request](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github) extension.
+2025-12-09 09:13:29.132 [info] Lock '/home/vscode/.vscode-remote/data/User/workspaceStorage/-51c18caf/vscode.lock': Lock acquired.
+2025-12-09 09:13:29.893 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: '*'
+2025-12-09 09:13:29.894 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-12-09 09:13:30.018 [info] ExtensionService#_doActivateExtension vscode.microsoft-authentication, startup: false, activationEvent: 'onAuthenticationRequest:microsoft'
+2025-12-09 09:13:30.319 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'api', root cause: GitHub.copilot-chat
+2025-12-09 09:13:30.338 [warning] Using default string since no string found in i18n bundle that has the key: The agent will work asynchronously to create a pull request with your requested changes. This chat's history will be summarized and appended to the pull request as context.
+2025-12-09 09:13:37.103 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-12-09 09:13:37.111 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-12-09 09:13:37.111 [info] ExtensionService#_doActivateExtension dbaeumer.vscode-eslint, startup: false, activationEvent: 'onStartupFinished'
+2025-12-09 09:13:37.111 [info] ExtensionService#_doActivateExtension esbenp.prettier-vscode, startup: false, activationEvent: 'onStartupFinished'
+2025-12-09 09:13:37.112 [info] ExtensionService#_doActivateExtension GitHub.vscode-pull-request-github, startup: false, activationEvent: 'onStartupFinished'
+2025-12-09 09:13:37.886 [error] Error: chatParticipant must be declared in package.json: claude-code
+    at NGt.$registerAgent (https://assets.github.dev/stable/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/workbench.web.main.internal.js:511:6057)
+2025-12-09 09:13:39.425 [info] Eager extensions activated
+2025-12-09 09:13:39.993 [warning] Using default string since no string found in i18n bundle that has the key: Learn about coding agent
+2025-12-09 09:13:39.993 [warning] Using default string since no string found in i18n bundle that has the key: Continue
+2025-12-09 09:13:39.993 [warning] Using default string since no string found in i18n bundle that has the key: Include changes
+2025-12-09 09:13:39.993 [warning] Using default string since no string found in i18n bundle that has the key: Ignore changes
+2025-12-09 09:13:39.993 [warning] Using default string since no string found in i18n bundle that has the key: Continue and don't ask again
+2025-12-09 09:13:39.993 [warning] Using default string since no string found in i18n bundle that has the key: Continue with truncation
+2025-12-09 09:13:39.993 [warning] Using default string since no string found in i18n bundle that has the key: The agent will work asynchronously to create a pull request with your requested changes.
+2025-12-09 09:13:39.993 [warning] Using default string since no string found in i18n bundle that has the key: Created from VS Code via the [GitHub Pull Request](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github) extension.
+2025-12-09 09:13:44.435 [info] ExtensionService#_doActivateExtension ms-vsliveshare.vsliveshare, startup: false, activationEvent: 'api', root cause: GitHub.vscode-pull-request-github
+2025-12-09 09:13:46.028 [error] Error: Unknown agent: "copilot-swe-agent"
+    at r7e.registerAgentImplementation (https://assets.github.dev/stable/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/workbench.web.main.internal.js:509:72843)
+    at NGt.$registerAgent (https://assets.github.dev/stable/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/out/vs/workbench/workbench.web.main.internal.js:511:7160)
+2025-12-09 09:14:33.926 [info] ExtensionService#_doActivateExtension vscode.simple-browser, startup: false, activationEvent: 'onOpenExternalUri:https'
+2025-12-09 09:14:50.054 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'

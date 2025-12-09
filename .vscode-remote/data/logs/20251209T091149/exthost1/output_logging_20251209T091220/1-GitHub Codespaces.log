@@ -1,0 +1,349 @@
+[Client I] GitHub Codespaces version 1.18.4
+[Client I] isRunningInWeb: "true"
+[Client V] Initializing authentication
+[API I] Successfully signed in
+[Client:extension:0d91 I] initializing
+[Client:extension:0d91:resolver I] created with protocol "codespaces"
+[RemoteExplorer I] Updating codespace performance info
+[DevContainerJsonSupport I] Initializing devcontainer.json support package
+[DevContainerJsonSupport V] [2025-12-09T09:12:53.644Z] Internal initialization of dev container support package...
+
+[Client I] Connecting to current codespace: cautious-yodel-g4vq5pjjq9g5c697
+[Command:Connect I] Decorator starting: ErrorNotification
+[Command:Connect I] Decorator starting: Telemetry
+[Client I] Jupyter API registered? false
+[API:retries-left-2 I] making GET request for "https://api.github.com/user/codespaces/cautious-yodel-g4vq5pjjq9g5c697"
+[RemoteExplorer I] Updating codespace performance info
+[Client:extension:0d91:resolver:resolve:1 I] resolve retry #3
+[Client:extension:0d91:resolver:resolve:1 I] resolving "codespaces+cautious-yodel-g4vq5pjjq9g5c697"
+[Client:extension:0d91:resolver:resolve:1 I] codespace: "cautious-yodel-g4vq5pjjq9g5c697", fetching details
+[Client:extension:0d91:resolver:resolve:1:fetch-codespace-info I] fetching codespace details for "cautious-yodel-g4vq5pjjq9g5c697"
+[Client:extension:0d91:resolver:resolve:1:fetch-codespace-info I] signed in, getting the details
+[Client:extension:0d91:resolver:resolve:1:fetch-codespace-info I] fetching codespace "cautious-yodel-g4vq5pjjq9g5c697" (retries left: 2)
+[API:retries-left-2 I] making GET request for "https://api.github.com/user/codespaces/cautious-yodel-g4vq5pjjq9g5c697"
+[RemoteExplorer I] Updating codespace performance info
+[Client:extension:0d91:resolver I] successfully fetched codespace details> object #0: {
+  "id": 37600757,
+  "name": "<31:<redacted>>",
+  "environment_id": "89a44829-1c9b-4515-bd65-1b8ce7a0e93e",
+  "owner": "<undefined:<redacted>>",
+  "billable_owner": {
+    "login": "tga79-ctrl",
+    "id": 233525019,
+    "node_id": "U_kgDODetPGw",
+    "avatar_url": "https://avatars.githubusercontent.com/u/233525019?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/tga79-ctrl",
+    "html_url": "https://github.com/tga79-ctrl",
+    "followers_url": "https://api.github.com/users/tga79-ctrl/followers",
+    "following_url": "https://api.github.com/users/tga79-ctrl/following{/other_user}",
+    "gists_url": "https://api.github.com/users/tga79-ctrl/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/tga79-ctrl/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/tga79-ctrl/subscriptions",
+    "organizations_url": "https://api.github.com/users/tga79-ctrl/orgs",
+    "repos_url": "https://api.github.com/users/tga79-ctrl/repos",
+    "events_url": "https://api.github.com/users/tga79-ctrl/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/tga79-ctrl/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "repository": {
+    "id": 587537775,
+    "node_id": "R_kgDOIwUdbw",
+    "name": "<22:<redacted>>",
+    "full_name": "Progate/path-study-environment",
+    "private": false,
+    "owner": "<undefined:<redacted>>",
+    "html_url": "https://github.com/Progate/path-study-environment",
+    "description": null,
+    "fork": false,
+    "url": "https://api.github.com/repos/Progate/path-study-environment",
+    "forks_url": "https://api.github.com/repos/Progate/path-study-environment/forks",
+    "keys_url": "https://api.github.com/repos/Progate/path-study-environment/keys{/key_id}",
+    "collaborators_url": "https://api.github.com/repos/Progate/path-study-environment/collaborators{/collaborator}",
+    "teams_url": "https://api.github.com/repos/Progate/path-study-environment/teams",
+    "hooks_url": "https://api.github.com/repos/Progate/path-study-environment/hooks",
+    "issue_events_url": "https://api.github.com/repos/Progate/path-study-environment/issues/events{/number}",
+    "events_url": "https://api.github.com/repos/Progate/path-study-environment/events",
+    "assignees_url": "https://api.github.com/repos/Progate/path-study-environment/assignees{/user}",
+    "branches_url": "https://api.github.com/repos/Progate/path-study-environment/branches{/branch}",
+    "tags_url": "https://api.github.com/repos/Progate/path-study-environment/tags",
+    "blobs_url": "https://api.github.com/repos/Progate/path-study-environment/git/blobs{/sha}",
+    "git_tags_url": "https://api.github.com/repos/Progate/path-study-environment/git/tags{/sha}",
+    "git_refs_url": "https://api.github.com/repos/Progate/path-study-environment/git/refs{/sha}",
+    "trees_url": "https://api.github.com/repos/Progate/path-study-environment/git/trees{/sha}",
+    "statuses_url": "https://api.github.com/repos/Progate/path-study-environment/statuses/{sha}",
+    "languages_url": "https://api.github.com/repos/Progate/path-study-environment/languages",
+    "stargazers_url": "https://api.github.com/repos/Progate/path-study-environment/stargazers",
+    "contributors_url": "https://api.github.com/repos/Progate/path-study-environment/contributors",
+    "subscribers_url": "https://api.github.com/repos/Progate/path-study-environment/subscribers",
+    "subscription_url": "https://api.github.com/repos/Progate/path-study-environment/subscription",
+    "commits_url": "https://api.github.com/repos/Progate/path-study-environment/commits{/sha}",
+    "git_commits_url": "https://api.github.com/repos/Progate/path-study-environment/git/commits{/sha}",
+    "comments_url": "https://api.github.com/repos/Progate/path-study-environment/comments{/number}",
+    "issue_comment_url": "https://api.github.com/repos/Progate/path-study-environment/issues/comments{/number}",
+    "contents_url": "https://api.github.com/repos/Progate/path-study-environment/contents/{+path}",
+    "compare_url": "https://api.github.com/repos/Progate/path-study-environment/compare/{base}...{head}",
+    "merges_url": "https://api.github.com/repos/Progate/path-study-environment/merges",
+    "archive_url": "https://api.github.com/repos/Progate/path-study-environment/{archive_format}{/ref}",
+    "downloads_url": "https://api.github.com/repos/Progate/path-study-environment/downloads",
+    "issues_url": "https://api.github.com/repos/Progate/path-study-environment/issues{/number}",
+    "pulls_url": "https://api.github.com/repos/Progate/path-study-environment/pulls{/number}",
+    "milestones_url": "https://api.github.com/repos/Progate/path-study-environment/milestones{/number}",
+    "notifications_url": "https://api.github.com/repos/Progate/path-study-environment/notifications{?since,all,participating}",
+    "labels_url": "https://api.github.com/repos/Progate/path-study-environment/labels{/name}",
+    "releases_url": "https://api.github.com/repos/Progate/path-study-environment/releases{/id}",
+    "deployments_url": "https://api.github.com/repos/Progate/path-study-environment/deployments"
+  },
+  "machine": {
+    "name": "<14:<redacted>>",
+    "display_name": "2 cores, 8 GB RAM, 32 GB storage",
+    "operating_system": "linux",
+    "storage_in_bytes": 34359738368,
+    "memory_in_bytes": 8589934592,
+    "cpus": 2,
+    "prebuild_availability": null
+  },
+  "prebuild": null,
+  "created_at": "2025-12-09T18:08:59+09:00",
+  "updated_at": "2025-12-09T18:13:01+09:00",
+  "last_used_at": "2025-12-09T18:08:59+09:00",
+  "state": "Available",
+  "url": "https://api.github.com/user/codespaces/cautious-yodel-g4vq5pjjq9g5c697",
+  "git_status": {
+    "ahead": 0,
+    "behind": 0,
+    "has_unpushed_changes": false,
+    "has_uncommitted_changes": false,
+    "ref": "main"
+  },
+  "location": "SouthEastAsia",
+  "idle_timeout_minutes": 30,
+  "web_url": "https://cautious-yodel-g4vq5pjjq9g5c697.github.dev",
+  "machines_url": "https://api.github.com/user/codespaces/cautious-yodel-g4vq5pjjq9g5c697/machines",
+  "start_url": "https://api.github.com/user/codespaces/cautious-yodel-g4vq5pjjq9g5c697/start",
+  "stop_url": "https://api.github.com/user/codespaces/cautious-yodel-g4vq5pjjq9g5c697/stop",
+  "pulls_url": null,
+  "recent_folders": [],
+  "runtime_constraints": {
+    "allowed_port_privacy_settings": [
+      "private",
+      "public"
+    ]
+  },
+  "connection": {
+    "sessionPath": "/home/vscode",
+    "tunnelProperties": {
+      "tunnelId": "peaceful-mountain-nk4tbpc",
+      "clusterId": "asse",
+      "domain": "app.github.dev",
+      "connectAccessToken": "<397:<redacted>>",
+      "managePortsAccessToken": "<404:<redacted>>",
+      "serviceUri": "https://global.rel.tunnels.api.visualstudio.com/"
+    }
+  },
+  "container_id": "e61c1bcf0816136be2a60298d49400a466298f7784f79f5096388e7b0ea0dff2",
+  "display_name": "cautious yodel",
+  "devcontainer_path": ".devcontainer/devcontainer.json",
+  "pending_operation": false,
+  "feature_flags": {
+    "developer": false,
+    "detailedActivityMonitor": false,
+    "vscodeAccountSwitching": true,
+    "enableSmbDiagnosticContinuousMonitoring": false,
+    "enableSmbDiagnosticOnAnomalyMonitoring": false,
+    "useEarlyWorkbenchWebClient": true,
+    "useCoiWebClient": false,
+    "remapUserNamespace": false,
+    "removeConnectRetriesWebClient": true,
+    "storageV2ExhaustiveValidation": false,
+    "forcePushShutdownTelemetry": true,
+    "useNewJupyterApi": true,
+    "improvedWarmupContainerReuse": true,
+    "storageV2ComprehensiveDiagnosticsCollection": false,
+    "usingCopilotWorkspaceConfig": false,
+    "copilotWorkspace": false,
+    "hostnameSpecificGitCredentialHelper": true,
+    "storageV2ForcedFlushes": false,
+    "storageV2AdvancedFsLogs": false,
+    "storageV2DisableIoUring": false,
+    "storageV2DisableCifsPrefetch": true,
+    "environmentChangesMonitorStopsWatcher": true,
+    "Basis": true,
+    "Skuheapscaling": true,
+    "CacheIde": true,
+    "Developer": false,
+    "Eap": false
+  },
+  "retention_period_minutes": 43200,
+  "retention_expires_at": null,
+  "template": {
+    "name": "<22:<redacted>>",
+    "language": "",
+    "description": null,
+    "author": "Progate",
+    "icon": null,
+    "icon_path": null,
+    "repository": {
+      "id": 587537775,
+      "node_id": "R_kgDOIwUdbw",
+      "name": "<22:<redacted>>",
+      "full_name": "Progate/path-study-environment",
+      "private": false,
+      "owner": "<undefined:<redacted>>",
+      "html_url": "https://github.com/Progate/path-study-environment",
+      "description": null,
+      "fork": false,
+      "url": "https://api.github.com/repos/Progate/path-study-environment",
+      "forks_url": "https://api.github.com/repos/Progate/path-study-environment/forks",
+      "keys_url": "https://api.github.com/repos/Progate/path-study-environment/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/Progate/path-study-environment/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/Progate/path-study-environment/teams",
+      "hooks_url": "https://api.github.com/repos/Progate/path-study-environment/hooks",
+      "issue_events_url": "https://api.github.com/repos/Progate/path-study-environment/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/Progate/path-study-environment/events",
+      "assignees_url": "https://api.github.com/repos/Progate/path-study-environment/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/Progate/path-study-environment/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/Progate/path-study-environment/tags",
+      "blobs_url": "https://api.github.com/repos/Progate/path-study-environment/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/Progate/path-study-environment/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/Progate/path-study-environment/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/Progate/path-study-environment/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/Progate/path-study-environment/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/Progate/path-study-environment/languages",
+      "stargazers_url": "https://api.github.com/repos/Progate/path-study-environment/stargazers",
+      "contributors_url": "https://api.github.com/repos/Progate/path-study-environment/contributors",
+      "subscribers_url": "https://api.github.com/repos/Progate/path-study-environment/subscribers",
+      "subscription_url": "https://api.github.com/repos/Progate/path-study-environment/subscription",
+      "commits_url": "https://api.github.com/repos/Progate/path-study-environment/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/Progate/path-study-environment/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/Progate/path-study-environment/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/Progate/path-study-environment/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/Progate/path-study-environment/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/Progate/path-study-environment/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/Progate/path-study-environment/merges",
+      "archive_url": "https://api.github.com/repos/Progate/path-study-environment/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/Progate/path-study-environment/downloads",
+      "issues_url": "https://api.github.com/repos/Progate/path-study-environment/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/Progate/path-study-environment/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/Progate/path-study-environment/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/Progate/path-study-environment/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/Progate/path-study-environment/labels{/name}",
+      "releases_url": "https://api.github.com/repos/Progate/path-study-environment/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/Progate/path-study-environment/deployments"
+    }
+  },
+  "publish_url": "https://api.github.com/user/codespaces/cautious-yodel-g4vq5pjjq9g5c697/publish"
+}
+[RemoteExplorer I] Updating codespace performance info
+[Client:extension:0d91:resolver:resolve:1:check-codespace-state I] codespace cautious-yodel-g4vq5pjjq9g5c697 (id: 89a44829-1c9b-4515-bd65-1b8ce7a0e93e) is in the "Default" state
+[Client:extension:0d91:resolver:resolve:1:check-codespace-state I] noop
+[Client:extension:0d91:resolver I] Initializing RPC client
+[Client:extension:0d91:resolver I] Running in web, using unix socket for communication
+[Client:extension:0d91:resolver I] Initializing Node-based codespace host service client
+[Client:extension:0d91:resolver I] Initializing Node-based VS Code server host service client
+[Client:extension:0d91:resolver I] Initializing Node-based Jupyter server host service client
+[Client:extension:0d91:resolver:resolve:1:check-codespace-state I] vscode connection options: > object #0: {
+  "environmentId": "89a44829-1c9b-4515-bd65-1b8ce7a0e93e",
+  "vsCodeCommit": "bf9252a2fb45be6893dd8870c0bf37e2e1766d61",
+  "vsCodeQuality": "stable",
+  "extensions": [
+    "GitHub.codespaces",
+    "GitHub.vscode-pull-request-github",
+    "Github.copilot"
+  ],
+  "telemetry": true
+}
+[RemoteExplorer I] Updating codespace details
+[Client:extension:0d91:resolver I] Executed start-remote-server using gRPC
+[Client:extension:0d91:resolver:resolve:1 I] vscode server remote port: "46273", local port: "undefined"}
+[Client V] connect duration: 6038 ms
+[Client:extension:0d91:resolver:resolve:1 I] Progress: Done
+[Client:extension:0d91:resolver I] Subscribed to event stream
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] launching background configuration tasks
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] Running in web, starting post attach command listener without disposable
+[Client:extension:0d91:resolver:resolve:1:background-tasks:post-attach-command-manager I] PostAttachCommandManager: addEnvironmentConfiguredEventCallback()
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] no max idle timeout notice
+[Client:extension:0d91:resolver:resolve:1:background-tasks V] checking correctness of the codespace session path> object #0: [
+  {
+    "uri": {
+      "$mid": 1,
+      "fsPath": "/home/vscode",
+      "external": "file:///home/vscode",
+      "path": "/home/vscode",
+      "scheme": "file"
+    },
+    "name": "<6:<redacted>>",
+    "index": 0
+  }
+]
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] Running in web, starting dev container change event listener without disposable
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] Running in web, starting secrets updated event listener without disposable
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] Running in web, starting codespace stopping event listener without disposable
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] starting activity monitor, isRunningInWeb: "true"
+[Client:extension:0d91:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] isRunningInWeb: true
+[Client:extension:0d91:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] starting activity monitor
+[Client:extension:0d91:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] Running in web, starting user notification event listener without disposable
+[Command:Connect I] Command [Connect to Codespace]: Connect to Codespace Success (10083ms)
+[Command:Connect I] Decorator finishing: Telemetry. Duration: 9ms (6 + 3)
+[Command:Connect I] Decorator finishing: ErrorNotification. Duration: 0ms (0 + 0)
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] Executed is-recovery-container using gRPC
+[Client:extension:0d91:resolver:resolve:1:background-tasks V] not in recovery container
+[Client:extension:0d91:resolver I] Received event: Subscribed
+[Client:extension:0d91:resolver I] Client 61760588-8efe-4b82-b88f-547db8d2bcb7 subscribed to event stream
+[Client:extension:0d91:resolver I] Received event: CreationLogUpdated
+[Client:extension:0d91:resolver I] Event payload: {"text":"Finding image...","type":"inProgress","isStreamingLogs":false}
+[Client:extension:0d91:resolver I] Received event: CreationLogUpdated
+[Client:extension:0d91:resolver I] Event payload: {"text":"Image found.","type":"succeeded","isStreamingLogs":false}
+[Client:extension:0d91:resolver I] Received event: CreationLogUpdated
+[Client:extension:0d91:resolver I] Event payload: {"text":"Building container...","type":"inProgress","isStreamingLogs":true}
+[Client:extension:0d91:resolver I] Received event: CreationLogUpdated
+[Client:extension:0d91:resolver I] Event payload: {"text":"Container built.","type":"succeeded","isStreamingLogs":false}
+[Client:extension:0d91:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[Client:extension:0d91:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] Executed get-container-persisted-folder using gRPC
+[Client:extension:0d91:resolver:resolve:1:background-tasks V] container folder path: "/workspaces/.codespaces/.persistedshare"
+[Client:extension:0d91:resolver:resolve:1:background-tasks V] shared folder path: "/workspaces/.codespaces/shared/postCreateOutput.json"
+[Client:extension:0d91:resolver:resolve:1:background-tasks V] shared file path: "/workspaces/.codespaces/shared/postCreateOutput.json"
+[Performance I] Executed get-container-persisted-folder using gRPC
+[ResourceUsage I] Executed get-container-persisted-folder using gRPC
+[ResourceUsage V] container folder path: "/workspaces/.codespaces/.persistedshare"
+[ResourceUsage V] shared folder path: "/workspaces/.codespaces/shared/resource-usage.json"
+[ResourceUsage V] shared file path: "/workspaces/.codespaces/shared/resource-usage.json"
+[ResourceUsage I] Starting monitor
+[ResourceUsage I] Checking if the codespace connection exists
+[ResourceUsage I] Running in web, starting monitor without disposable
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] Executed configure-environment using gRPC
+[Client:extension:0d91:resolver:resolve:1:background-tasks:openDefaultFiles I] Skipping openFiles in the web because it is handled by the embedder
+[RemoteExplorer I] Updating codespace performance info
+[RemoteExplorer I] Updating codespace details
+[Performance I] Starting monitor
+[Performance I] Checking if the codespace connection exists
+[Performance I] Running in web, starting monitor without disposable
+[Client:extension:0d91:resolver I] Received event: EnvironmentConfigured
+[Client:extension:0d91:resolver:resolve:1:background-tasks:post-attach-command-manager I] PostAttachCommandManager: handleEnvironmentConfiguredEvent()
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] GetRemotePid: Echoing $PPID to /tmp/codespace_pids/.pid-1cd4077d-dbad-4d22-b56b-294d4c77ff0c...
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] GetRemotePid: Start polling for existance of PID file at file:///tmp/codespace_pids/.pid-1cd4077d-dbad-4d22-b56b-294d4c77ff0c took 1 ms...
+[Performance I] Executed get-performance-data using gRPC
+[Client:extension:0d91:resolver:resolve:1:background-tasks I] GetRemotePid: We've run out of time (7317 ms) to find our PID file...
+[Performance I] Executed get-performance-data using gRPC
+[Client:extension:0d91:resolver:resolve:1:background-tasks:post-attach-command-manager I] PostAttachCommandManager: commandsKey: codespaces.1030.runningPostAttachCommands
+[Client:extension:0d91:resolver:resolve:1:background-tasks:post-attach-command-manager I] PostAttachCommandManager: Running /bin/bash ~/environment/.devcontainer/postAttachCommand.sh in terminal Codespaces: /bin/bash ~/environment/.devcontainer/postAttachCommand.sh
+[Performance I] Executed get-performance-data using gRPC
+[Client:extension:0d91:resolver:resolve:1:background-tasks:post-attach-command-manager I] PostAttachCommandManager: Added Codespaces: /bin/bash ~/environment/.devcontainer/postAttachCommand.sh to codespaces.1030.runningPostAttachCommands
+[Performance I] Executed get-performance-data using gRPC
+[Performance I] Executed get-performance-data using gRPC
+[Performance I] Executed get-performance-data using gRPC
+[Performance I] Executed get-performance-data using gRPC
+[Performance I] Executed get-performance-data using gRPC
+[Performance I] Executed get-performance-data using gRPC
+[Performance I] Executed get-performance-data using gRPC
+[Performance I] Executed get-performance-data using gRPC
+[Performance I] Executed get-performance-data using gRPC
+[Performance I] Executed get-performance-data using gRPC
+[Performance I] Executed get-performance-data using gRPC
+[Client:extension:0d91:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider V] sending activity heartbeat
+[Client:extension:0d91:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Executed notify-codespace-of-client-activity using gRPC
+[Client:extension:0d91:resolver:resolve:1:background-tasks:activity-monitor:vscode-activity-provider I] Activity signal sent with result true

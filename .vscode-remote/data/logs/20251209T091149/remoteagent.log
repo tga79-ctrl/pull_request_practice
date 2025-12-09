@@ -1,0 +1,220 @@
+2025-12-09 09:11:49.527 [trace] Remote configuration data at /home/vscode/.vscode-remote
+2025-12-09 09:11:49.527 [trace] process arguments: {"_":[],"host":"127.0.0.1","port":"0","connection-token-file":"/home/vscode/.vscode-remote/data/Machine/.connection-token-bf9252a2fb45be6893dd8870c0bf37e2e1766d61","without-connection-token":false,"disable-websocket-compression":false,"print-startup-performance":false,"print-ip-address":false,"accept-server-license-terms":true,"server-data-dir":"/home/vscode/.vscode-remote","enable-smoke-test-driver":false,"disable-telemetry":false,"disable-experiments":false,"disable-workspace-trust":false,"log":["trace"],"force-disable-user-env":true,"enable-sync":false,"use-test-resolver":false,"extensions-download-dir":"/home/vscode/.vscode-remote/extensionsCache","install-extension":["ms-azuretools.vscode-docker","dbaeumer.vscode-eslint","github.copilot","loiane.ts-extension-pack","mechatroner.rainbow-csv","mhutchie.git-graph","mikestead.dotenv","ms-vsliveshare.vsliveshare","ms-vscode.live-server","prisma.prisma"],"install-builtin-extension":["GitHub.vscode-pull-request-github","github.github-vscode-theme","github.codespaces"],"update-extensions":false,"list-extensions":false,"show-versions":false,"force":false,"do-not-sync":true,"do-not-include-pack-dependencies":false,"pre-release":false,"start-server":true,"enable-remote-auto-shutdown":true,"remote-auto-shutdown-without-delay":false,"use-host-proxy":false,"without-browser-env-var":false,"help":false,"version":false,"user-data-dir":"/home/vscode/.vscode-remote/data","builtin-extensions-dir":"/vscode/bin/linux-x64/bf9252a2fb45be6893dd8870c0bf37e2e1766d61/extensions","extensions-dir":"/home/vscode/.vscode-remote/extensions","logsPath":"/home/vscode/.vscode-remote/data/logs/20251209T091149"}
+2025-12-09 09:11:49.527 [info] 
+
+
+
+
+2025-12-09 09:11:49.527 [trace] [File Watcher (node.js)] Request to start watching: /home/vscode/.vscode-remote/data/Machine (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>),/home/vscode/.vscode-remote/data/Machine/settings.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+2025-12-09 09:11:49.528 [trace] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/data/Machine'
+2025-12-09 09:11:49.536 [trace] Installing builtin extensions passed via args...
+2025-12-09 09:11:49.538 [trace] Started scanning system extensions
+2025-12-09 09:11:49.538 [trace] Started scanning user extensions {"$mid":1,"external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"}
+2025-12-09 09:11:49.539 [trace] Installing extensions passed via args...
+2025-12-09 09:11:49.542 [info] Extension host agent started.
+2025-12-09 09:11:49.666 [trace] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/data/Machine/settings.json'
+2025-12-09 09:11:49.683 [debug] Error while reading the extension cache file: /home/vscode/.vscode-remote/data/CachedProfilesData/__default__profile__/extensions.builtin.cache Unable to read file '/home/vscode/.vscode-remote/data/CachedProfilesData/__default__profile__/extensions.builtin.cache' (Error: Unable to resolve nonexistent file '/home/vscode/.vscode-remote/data/CachedProfilesData/__default__profile__/extensions.builtin.cache')
+2025-12-09 09:11:49.684 [trace] [File Watcher (node.js)] Request to start watching: /home/vscode/.vscode-remote/extensions (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+2025-12-09 09:11:49.685 [info] Started initializing default profile extensions in extensions installation folder. file:///home/vscode/.vscode-remote/extensions
+2025-12-09 09:11:49.700 [trace] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/esbenp.prettier-vscode-11.0.2
+2025-12-09 09:11:49.700 [trace] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/ms-azuretools.vscode-docker-2.0.0
+2025-12-09 09:11:49.700 [trace] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/ms-toolsai.jupyter-2025.10.2025101002
+2025-12-09 09:11:49.700 [trace] Deleting from cache /home/vscode/.vscode-remote/extensionsCache/ritwickdey.liveserver-5.7.9
+2025-12-09 09:11:49.701 [trace] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/extensions'
+2025-12-09 09:11:49.716 [debug] ComputeTargetPlatform: linux-x64
+2025-12-09 09:11:49.748 [trace] [File Watcher (node.js)] [raw] ["rename"] extensions.json
+2025-12-09 09:11:49.748 [trace] [File Watcher (node.js)] [raw] ["change"] extensions.json
+2025-12-09 09:11:49.749 [trace] [File Watcher (node.js)] [ADDED] /home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:11:49.752 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/vscode/.vscode-remote/extensions
+2025-12-09 09:11:49.753 [trace] Scanned user extensions: 0
+2025-12-09 09:11:49.754 [trace] [File Watcher (node.js)] Request to start watching: /home/vscode/.vscode-remote/extensions/extensions.json (excludes: <none>, includes: <all>, filter: <none>, correlationId: <none>)
+2025-12-09 09:11:49.756 [trace] [File Watcher (node.js)] Started watching: '/home/vscode/.vscode-remote/extensions/extensions.json'
+2025-12-09 09:11:49.764 [trace] Scanned system extensions: 33
+2025-12-09 09:11:49.784 [debug] ComputeTargetPlatform: linux-x64
+2025-12-09 09:11:49.824 [trace] [File Watcher (node.js)]  >> normalized [ADDED] /home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:11:49.848 [trace] [File Watcher (node.js)] [CHANGED] /home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:11:49.923 [trace] [File Watcher (node.js)]  >> normalized [CHANGED] /home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:11:50.865 [info] [127.0.0.1][fe94b220][ManagementConnection] New connection established.
+2025-12-09 09:11:51.213 [trace] ExtensionManagementService.updateControlCache
+2025-12-09 09:11:51.214 [trace] Started scanning system extensions
+2025-12-09 09:11:51.214 [trace] Started scanning user extensions {"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"}
+2025-12-09 09:11:51.217 [trace] AbstractMcpResourceManagementService#populateLocalServers file:///home/vscode/.vscode-remote/data/User/mcp.json
+2025-12-09 09:11:51.219 [info] Log level changed to info
+2025-12-09 09:11:51.394 [info] Installing builtin extension 'github.github-vscode-theme'...
+2025-12-09 09:11:51.395 [info] Installing builtin extension 'github.codespaces'...
+2025-12-09 09:11:51.443 [info] Installing builtin extension 'github.vscode-pull-request-github'...
+2025-12-09 09:11:51.452 [info] Getting Manifest... github.github-vscode-theme
+2025-12-09 09:11:51.454 [info] Getting Manifest... github.codespaces
+2025-12-09 09:11:51.454 [info] Getting Manifest... github.vscode-pull-request-github
+2025-12-09 09:11:51.512 [info] Installing extension: github.vscode-pull-request-github {"isMachineScoped":true,"installPreReleaseVersion":false,"isBuiltin":true,"installGivenVersion":false,"isApplicationScoped":true,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:11:51.513 [info] Installing extension: github.github-vscode-theme {"isMachineScoped":true,"installPreReleaseVersion":false,"isBuiltin":true,"installGivenVersion":false,"isApplicationScoped":true,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:11:51.514 [info] Installing extension: github.codespaces {"isMachineScoped":true,"installPreReleaseVersion":false,"isBuiltin":true,"installGivenVersion":false,"isApplicationScoped":true,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:11:54.030 [info] [127.0.0.1][bedb47de][ExtensionHostConnection] New connection established.
+2025-12-09 09:11:54.092 [info] [127.0.0.1][bedb47de][ExtensionHostConnection] <1006> Launched Extension Host Process.
+2025-12-09 09:12:00.620 [info] Extension signature verification result for github.github-vscode-theme: Success. Internal Code: 0. Executed: true. Duration: 7753ms.
+2025-12-09 09:12:00.794 [info] Extension signature verification result for github.codespaces: Success. Internal Code: 0. Executed: true. Duration: 7914ms.
+2025-12-09 09:12:00.886 [info] Extension signature verification result for github.vscode-pull-request-github: Success. Internal Code: 0. Executed: true. Duration: 7645ms.
+2025-12-09 09:12:00.997 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/github.github-vscode-theme-6.3.5: github.github-vscode-theme
+2025-12-09 09:12:01.380 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/github.vscode-pull-request-github-0.122.1: github.vscode-pull-request-github
+2025-12-09 09:12:01.571 [info] Renamed to /home/vscode/.vscode-remote/extensions/github.vscode-pull-request-github-0.122.1
+2025-12-09 09:12:01.572 [info] Renamed to /home/vscode/.vscode-remote/extensions/github.github-vscode-theme-6.3.5
+2025-12-09 09:12:01.655 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4: github.codespaces
+2025-12-09 09:12:01.687 [info] Renamed to /home/vscode/.vscode-remote/extensions/github.codespaces-1.18.4
+2025-12-09 09:12:01.753 [info] Extension installed successfully: github.github-vscode-theme file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:12:01.753 [info] Extension installed successfully: github.vscode-pull-request-github file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:12:01.753 [info] Extension installed successfully: github.codespaces file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:12:01.760 [info] Extension 'github.github-vscode-theme' v6.3.5 was successfully installed.
+2025-12-09 09:12:01.761 [info] Extension 'github.vscode-pull-request-github' v0.122.1 was successfully installed.
+2025-12-09 09:12:01.762 [info] Extension 'github.codespaces' v1.18.4 was successfully installed.
+2025-12-09 09:12:01.762 [info] Installing extensions...
+2025-12-09 09:12:04.216 [info] Installing extensions...
+2025-12-09 09:12:04.456 [info] Installing extension 'ms-ceintl.vscode-language-pack-ja'...
+2025-12-09 09:12:04.627 [info] Installing extension 'loiane.ts-extension-pack'...
+2025-12-09 09:12:04.633 [info] Installing extension 'ms-azuretools.vscode-docker'...
+2025-12-09 09:12:04.636 [info] Installing extension 'dbaeumer.vscode-eslint'...
+2025-12-09 09:12:04.703 [info] Getting Manifest... ms-ceintl.vscode-language-pack-ja
+2025-12-09 09:12:04.713 [info] Installing extension: ms-ceintl.vscode-language-pack-ja {"isMachineScoped":true,"isBuiltin":false,"installGivenVersion":false,"isApplicationScoped":true,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.153 [info] Installing extension 'ms-vscode.live-server'...
+2025-12-09 09:12:05.157 [info] Installing extension 'ms-vsliveshare.vsliveshare'...
+2025-12-09 09:12:05.159 [info] Installing extension 'prisma.prisma'...
+2025-12-09 09:12:05.297 [info] Installing extension 'github.copilot'...
+2025-12-09 09:12:05.327 [info] Installing extension 'mechatroner.rainbow-csv'...
+2025-12-09 09:12:05.392 [info] Installing extension 'mikestead.dotenv'...
+2025-12-09 09:12:05.458 [info] Installing extension 'mhutchie.git-graph'...
+2025-12-09 09:12:05.460 [info] Getting Manifest... loiane.ts-extension-pack
+2025-12-09 09:12:05.460 [info] Getting Manifest... ms-azuretools.vscode-docker
+2025-12-09 09:12:05.460 [info] Getting Manifest... dbaeumer.vscode-eslint
+2025-12-09 09:12:05.460 [info] Getting Manifest... ms-vscode.live-server
+2025-12-09 09:12:05.460 [info] Getting Manifest... ms-vsliveshare.vsliveshare
+2025-12-09 09:12:05.460 [info] Getting Manifest... prisma.prisma
+2025-12-09 09:12:05.460 [info] Getting Manifest... github.copilot
+2025-12-09 09:12:05.460 [info] Getting Manifest... mechatroner.rainbow-csv
+2025-12-09 09:12:05.460 [info] Getting Manifest... mikestead.dotenv
+2025-12-09 09:12:05.460 [info] Getting Manifest... mhutchie.git-graph
+2025-12-09 09:12:05.545 [info] Installing extension: loiane.ts-extension-pack {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.545 [info] Installing extension: ms-vsliveshare.vsliveshare {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.546 [info] Installing extension: dbaeumer.vscode-eslint {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.548 [info] Installing extension: prisma.prisma {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.548 [info] Installing extension: ms-vscode.live-server {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.549 [info] Installing extension: ms-azuretools.vscode-docker {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.549 [info] Installing extension: mikestead.dotenv {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.549 [info] Installing extension: mhutchie.git-graph {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.550 [info] Installing extension: mechatroner.rainbow-csv {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.552 [info] Installing extension: github.copilot {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"}}
+2025-12-09 09:12:05.784 [info] Getting Manifest... ms-azuretools.vscode-containers
+2025-12-09 09:12:05.792 [info] Getting Manifest... github.copilot-chat
+2025-12-09 09:12:05.923 [info] Getting Manifest... christian-kohler.path-intellisense
+2025-12-09 09:12:05.946 [info] Installing extension: github.copilot-chat {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"},"pinned":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2025-12-09 09:12:06.230 [info] Installing extension: ms-azuretools.vscode-containers {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"},"pinned":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2025-12-09 09:12:06.356 [info] Getting Manifest... esbenp.prettier-vscode
+2025-12-09 09:12:06.715 [info] Getting Manifest... rbbit.typescript-hero
+2025-12-09 09:12:06.753 [info] Getting Manifest... pmneo.tsimporter
+2025-12-09 09:12:06.797 [info] Getting Manifest... gregorbiswanger.json2ts
+2025-12-09 09:12:06.848 [info] Getting Manifest... stringham.move-ts
+2025-12-09 09:12:06.886 [info] Installing extension: christian-kohler.path-intellisense {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"},"pinned":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2025-12-09 09:12:06.887 [info] Installing extension: esbenp.prettier-vscode {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"},"pinned":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2025-12-09 09:12:06.887 [info] Installing extension: rbbit.typescript-hero {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"},"pinned":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2025-12-09 09:12:06.887 [info] Installing extension: pmneo.tsimporter {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"},"pinned":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2025-12-09 09:12:06.887 [info] Installing extension: gregorbiswanger.json2ts {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"},"pinned":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2025-12-09 09:12:06.888 [info] Installing extension: stringham.move-ts {"isMachineScoped":true,"installPreReleaseVersion":false,"isApplicationScoped":true,"isBuiltin":false,"installGivenVersion":false,"profileLocation":{"$mid":1,"fsPath":"/home/vscode/.vscode-remote/extensions/extensions.json","external":"file:///home/vscode/.vscode-remote/extensions/extensions.json","path":"/home/vscode/.vscode-remote/extensions/extensions.json","scheme":"file"},"productVersion":{"version":"1.106.3","date":"2025-11-25T22:28:18.024Z"},"pinned":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2025-12-09 09:12:07.516 [info] Extension signature verification result for ms-ceintl.vscode-language-pack-ja: Success. Internal Code: 0. Executed: true. Duration: 2108ms.
+2025-12-09 09:12:13.798 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/ms-ceintl.vscode-language-pack-ja-1.106.2025111209: ms-ceintl.vscode-language-pack-ja
+2025-12-09 09:12:14.093 [info] Renamed to /home/vscode/.vscode-remote/extensions/ms-ceintl.vscode-language-pack-ja-1.106.2025111209
+2025-12-09 09:12:14.297 [info] Adding language packs from the extension ms-ceintl.vscode-language-pack-ja
+2025-12-09 09:12:14.730 [info] Extension installed successfully: ms-ceintl.vscode-language-pack-ja file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:12:14.756 [info] Extension 'ms-ceintl.vscode-language-pack-ja' v1.106.2025111209 was successfully installed.
+2025-12-09 09:12:31.101 [info] Extension signature verification result for stringham.move-ts: Success. Internal Code: 0. Executed: true. Duration: 22470ms.
+2025-12-09 09:12:32.955 [info] Extension signature verification result for loiane.ts-extension-pack: Success. Internal Code: 0. Executed: true. Duration: 24521ms.
+2025-12-09 09:12:34.117 [info] Extension signature verification result for github.copilot: Success. Internal Code: 0. Executed: true. Duration: 26053ms.
+2025-12-09 09:12:35.032 [info] Extension signature verification result for dbaeumer.vscode-eslint: Success. Internal Code: 0. Executed: true. Duration: 26667ms.
+2025-12-09 09:12:36.299 [info] Extension signature verification result for mikestead.dotenv: Success. Internal Code: 0. Executed: true. Duration: 27727ms.
+2025-12-09 09:12:36.656 [info] Extension signature verification result for ms-azuretools.vscode-containers: Success. Internal Code: 0. Executed: true. Duration: 28126ms.
+2025-12-09 09:12:37.258 [info] Extension signature verification result for esbenp.prettier-vscode: Success. Internal Code: 0. Executed: true. Duration: 28012ms.
+2025-12-09 09:12:37.543 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/loiane.ts-extension-pack-0.3.0: loiane.ts-extension-pack
+2025-12-09 09:12:37.663 [info] Extension signature verification result for pmneo.tsimporter: Success. Internal Code: 0. Executed: true. Duration: 28470ms.
+2025-12-09 09:12:38.560 [info] Extension signature verification result for mhutchie.git-graph: Success. Internal Code: 0. Executed: true. Duration: 27970ms.
+2025-12-09 09:12:38.745 [info] Extension signature verification result for ms-vscode.live-server: Success. Internal Code: 0. Executed: true. Duration: 29737ms.
+2025-12-09 09:12:38.831 [info] Renamed to /home/vscode/.vscode-remote/extensions/loiane.ts-extension-pack-0.3.0
+2025-12-09 09:12:38.872 [info] Extension signature verification result for gregorbiswanger.json2ts: Success. Internal Code: 0. Executed: true. Duration: 29575ms.
+2025-12-09 09:12:38.909 [info] Extension signature verification result for ms-azuretools.vscode-docker: Success. Internal Code: 0. Executed: true. Duration: 30445ms.
+2025-12-09 09:12:39.268 [info] Extension signature verification result for christian-kohler.path-intellisense: Success. Internal Code: 0. Executed: true. Duration: 28992ms.
+2025-12-09 09:12:39.314 [info] Extension signature verification result for mechatroner.rainbow-csv: Success. Internal Code: 0. Executed: true. Duration: 29280ms.
+2025-12-09 09:12:39.554 [info] Extension signature verification result for github.copilot-chat: Success. Internal Code: 0. Executed: true. Duration: 29414ms.
+2025-12-09 09:12:40.171 [info] Extension signature verification result for rbbit.typescript-hero: Success. Internal Code: 0. Executed: true. Duration: 29738ms.
+2025-12-09 09:12:40.277 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/mikestead.dotenv-1.0.1: mikestead.dotenv
+2025-12-09 09:12:40.581 [info] Renamed to /home/vscode/.vscode-remote/extensions/mikestead.dotenv-1.0.1
+2025-12-09 09:12:40.634 [info] Extension signature verification result for ms-vsliveshare.vsliveshare: Success. Internal Code: 0. Executed: true. Duration: 28961ms.
+2025-12-09 09:12:40.758 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/dbaeumer.vscode-eslint-3.0.20: dbaeumer.vscode-eslint
+2025-12-09 09:12:40.818 [info] Extension signature verification result for prisma.prisma: Success. Internal Code: 0. Executed: true. Duration: 28430ms.
+2025-12-09 09:12:40.893 [info] Renamed to /home/vscode/.vscode-remote/extensions/dbaeumer.vscode-eslint-3.0.20
+2025-12-09 09:12:40.924 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/ms-azuretools.vscode-docker-2.0.0: ms-azuretools.vscode-docker
+2025-12-09 09:12:41.181 [info] Renamed to /home/vscode/.vscode-remote/extensions/ms-azuretools.vscode-docker-2.0.0
+2025-12-09 09:12:42.057 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/pmneo.tsimporter-2.0.1: pmneo.tsimporter
+2025-12-09 09:12:42.208 [info] Renamed to /home/vscode/.vscode-remote/extensions/pmneo.tsimporter-2.0.1
+2025-12-09 09:12:42.988 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/ms-vscode.live-server-0.4.16: ms-vscode.live-server
+2025-12-09 09:12:43.262 [info] Renamed to /home/vscode/.vscode-remote/extensions/ms-vscode.live-server-0.4.16
+2025-12-09 09:12:43.812 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/christian-kohler.path-intellisense-2.10.0: christian-kohler.path-intellisense
+2025-12-09 09:12:43.894 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/mhutchie.git-graph-1.30.0: mhutchie.git-graph
+2025-12-09 09:12:44.150 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/mechatroner.rainbow-csv-3.23.0: mechatroner.rainbow-csv
+2025-12-09 09:12:44.420 [info] [127.0.0.1][bedb47de][ExtensionHostConnection] The client has reconnected.
+2025-12-09 09:12:45.009 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/esbenp.prettier-vscode-11.0.2: esbenp.prettier-vscode
+2025-12-09 09:12:45.520 [info] Renamed to /home/vscode/.vscode-remote/extensions/christian-kohler.path-intellisense-2.10.0
+2025-12-09 09:12:45.727 [info] Renamed to /home/vscode/.vscode-remote/extensions/mechatroner.rainbow-csv-3.23.0
+2025-12-09 09:12:45.730 [info] Renamed to /home/vscode/.vscode-remote/extensions/mhutchie.git-graph-1.30.0
+2025-12-09 09:12:45.733 [info] Renamed to /home/vscode/.vscode-remote/extensions/esbenp.prettier-vscode-11.0.2
+2025-12-09 09:12:45.994 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/ms-azuretools.vscode-containers-2.3.0: ms-azuretools.vscode-containers
+2025-12-09 09:12:46.182 [info] Renamed to /home/vscode/.vscode-remote/extensions/ms-azuretools.vscode-containers-2.3.0
+2025-12-09 09:12:56.581 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/github.copilot-chat-0.33.5: github.copilot-chat
+2025-12-09 09:12:58.891 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/github.copilot-1.388.0: github.copilot
+2025-12-09 09:12:59.524 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/ms-vsliveshare.vsliveshare-1.0.5959: ms-vsliveshare.vsliveshare
+2025-12-09 09:12:59.823 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/gregorbiswanger.json2ts-0.0.6: gregorbiswanger.json2ts
+2025-12-09 09:13:02.094 [info] Renamed to /home/vscode/.vscode-remote/extensions/github.copilot-chat-0.33.5
+2025-12-09 09:13:02.242 [info] Renamed to /home/vscode/.vscode-remote/extensions/ms-vsliveshare.vsliveshare-1.0.5959
+2025-12-09 09:13:02.246 [info] Renamed to /home/vscode/.vscode-remote/extensions/github.copilot-1.388.0
+2025-12-09 09:13:02.247 [info] Renamed to /home/vscode/.vscode-remote/extensions/gregorbiswanger.json2ts-0.0.6
+2025-12-09 09:13:02.647 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/stringham.move-ts-1.12.0: stringham.move-ts
+2025-12-09 09:13:02.935 [info] Renamed to /home/vscode/.vscode-remote/extensions/stringham.move-ts-1.12.0
+2025-12-09 09:13:05.891 [info] [127.0.0.1][fa63b6f5][ExtensionHostConnection] New connection established.
+2025-12-09 09:13:05.919 [info] [127.0.0.1][fa63b6f5][ExtensionHostConnection] <2548> Launched Extension Host Process.
+2025-12-09 09:13:05.942 [info] [127.0.0.1][239b3f5d][ManagementConnection] New connection established.
+2025-12-09 09:13:13.261 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/rbbit.typescript-hero-3.0.0: rbbit.typescript-hero
+2025-12-09 09:13:15.039 [info] Renamed to /home/vscode/.vscode-remote/extensions/rbbit.typescript-hero-3.0.0
+2025-12-09 09:13:28.047 [info] Extracted extension to file:///home/vscode/.vscode-remote/extensions/prisma.prisma-31.1.0: prisma.prisma
+2025-12-09 09:13:30.261 [info] Renamed to /home/vscode/.vscode-remote/extensions/prisma.prisma-31.1.0
+2025-12-09 09:13:30.456 [info] Extension installed successfully: loiane.ts-extension-pack file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.456 [info] Extension installed successfully: mikestead.dotenv file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.456 [info] Extension installed successfully: dbaeumer.vscode-eslint file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.456 [info] Extension installed successfully: ms-azuretools.vscode-docker file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.456 [info] Extension installed successfully: pmneo.tsimporter file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.456 [info] Extension installed successfully: ms-vscode.live-server file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.456 [info] Extension installed successfully: christian-kohler.path-intellisense file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.456 [info] Extension installed successfully: mechatroner.rainbow-csv file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.456 [info] Extension installed successfully: mhutchie.git-graph file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.456 [info] Extension installed successfully: esbenp.prettier-vscode file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.457 [info] Extension installed successfully: ms-azuretools.vscode-containers file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.457 [info] Extension installed successfully: github.copilot-chat file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.457 [info] Extension installed successfully: github.copilot file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.457 [info] Extension installed successfully: gregorbiswanger.json2ts file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.457 [info] Extension installed successfully: ms-vsliveshare.vsliveshare file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.457 [info] Extension installed successfully: stringham.move-ts file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.457 [info] Extension installed successfully: rbbit.typescript-hero file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.457 [info] Extension installed successfully: prisma.prisma file:///home/vscode/.vscode-remote/extensions/extensions.json
+2025-12-09 09:13:30.489 [info] Extension 'loiane.ts-extension-pack' v0.3.0 was successfully installed.
+2025-12-09 09:13:30.489 [info] Extension 'mikestead.dotenv' v1.0.1 was successfully installed.
+2025-12-09 09:13:30.489 [info] Extension 'dbaeumer.vscode-eslint' v3.0.20 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'ms-azuretools.vscode-docker' v2.0.0 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'pmneo.tsimporter' v2.0.1 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'ms-vscode.live-server' v0.4.16 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'christian-kohler.path-intellisense' v2.10.0 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'mechatroner.rainbow-csv' v3.23.0 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'mhutchie.git-graph' v1.30.0 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'esbenp.prettier-vscode' v11.0.2 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'ms-azuretools.vscode-containers' v2.3.0 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'github.copilot-chat' v0.33.5 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'github.copilot' v1.388.0 was successfully installed.
+2025-12-09 09:13:30.490 [info] Extension 'gregorbiswanger.json2ts' v0.0.6 was successfully installed.
+2025-12-09 09:13:30.491 [info] Extension 'ms-vsliveshare.vsliveshare' v1.0.5959 was successfully installed.
+2025-12-09 09:13:30.491 [info] Extension 'stringham.move-ts' v1.12.0 was successfully installed.
+2025-12-09 09:13:30.491 [info] Extension 'rbbit.typescript-hero' v3.0.0 was successfully installed.
+2025-12-09 09:13:30.491 [info] Extension 'prisma.prisma' v31.1.0 was successfully installed.
+2025-12-09 09:16:49.543 [info] New EH opened, aborting shutdown

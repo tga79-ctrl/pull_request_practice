@@ -1,0 +1,15 @@
+[2025-12-09 09:13:40.710] Starting Git Graph ...
+[2025-12-09 09:13:44.839] Using git (version: 2.51.1)
+[2025-12-09 09:13:44.847] Started Git Graph - Ready to use!
+[2025-12-09 09:13:44.848] Searching workspace for new repos ...
+[2025-12-09 09:13:44.859] > git rev-parse --show-toplevel
+[2025-12-09 09:13:46.495] Successfully set Visual Studio Code Context "git-graph:codiconsSupported" to "true"
+[2025-12-09 09:13:46.676] Completed searching workspace for new repos
+[2025-12-09 09:13:49.939] > git rev-parse --show-toplevel
+[2025-12-09 09:13:50.292] > git rev-parse --show-toplevel
+[2025-12-09 09:13:50.320] > git rev-parse --show-toplevel
+[2025-12-09 09:13:53.469] > git rev-parse --show-toplevel
+[2025-12-09 09:13:53.637] > git rev-parse --show-toplevel
+[2025-12-09 09:17:13.247] > git rev-parse --show-toplevel
+[2025-12-09 09:17:13.253] Added new repo: /home/vscode
+[2025-12-09 09:17:13.257] Showing "Git Graph" Status Bar Item
